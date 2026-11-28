@@ -102,6 +102,7 @@ nginx/
 ├── ⚙️ default.conf                      # Default NGINX configuration
 ├── 🐳 dive-ci.yml                       # Dive configuration for Docker image analysis
 ├── 🐳 Dockerfile.template               # Dockerfile template (dynamic generation)
+├── 🛠️ _config.txt                       # Config file for deployment with GitHub Pages
 ├── 🙈 .dockerignore                     # Files to exclude from Docker build context
 ├── ⚙️ .editorconfig                     # EditorConfig for consistent coding styles
 ├── 🔧 .env                              # Environment variables configuration
@@ -119,6 +120,7 @@ nginx/
 │       ├── 🔨 build.yml                 # Build and testing workflow
 │       ├── 🔒 codeql.yml                # Static security analysis (CodeQL)
 │       ├── 🏷️ label.yml                 # Workflow for triage PR and apply labels
+│       ├── 💡 gh-pages.yml              # Deploy with GitHub Pages dependencies preinstalled
 │       └── ⬆️ renovate.yml              # Workflow for update tag and digest of base image
 ├── 🙈 .gitignore                        # Git ignore rules
 ├── ✅ hadolint.yaml                     # Hadolint configuration (Dockerfile linter)
