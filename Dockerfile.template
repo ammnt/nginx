@@ -31,14 +31,14 @@ RUN addgroup --system --gid "10001" nginx && adduser --disabled-password --shell
         upx=5.2.0-r0 \
         perl=5.42.3-r0 \
         cmake=4.2.3-r0 \
-        zstd-dev=1.5.7-r2 \
-        zstd-static=1.5.7-r2 \
+        zstd-dev=1.6.0-r1 \
+        zstd-static=1.6.0-r1 \
         brotli-dev=1.2.1-r0 \
         brotli-static=1.2.1-r0 \
         autoconf=2.73-r0 \
         automake=1.18.1-r1 \
         libtool=2.6.0-r1 \
-        python3-dev=3.14.10-r1 \
+        python3-dev=3.14.10-r2 \
         cargo=1.96.1-r0 \
         rust=1.96.1-r0 \
         pkgconf=2.5.1-r0 \
