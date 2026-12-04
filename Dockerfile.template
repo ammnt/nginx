@@ -17,9 +17,9 @@ WORKDIR /tmp
 RUN addgroup --system --gid "10001" nginx && adduser --disabled-password --shell /bin/false --ingroup nginx --uid "10001" --no-create-home nginx \
     # Install build dependencies
     && apk add -q --no-cache \
-        clang22=22.1.8-r1 \
-        clang22-dev=22.1.8-r1 \
-        lld22=22.1.8-r1 \
+        clang23=23.1.6-r0 \
+        clang23-dev=23.1.6-r0 \
+        lld23=23.1.6-r0 \
         llvm=23-r0 \
         make=4.4.1-r4 \
         git=2.56.1-r0 \
