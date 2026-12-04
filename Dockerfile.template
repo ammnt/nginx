@@ -1,7 +1,5 @@
 # Build arguments for version pinning and reproducibility
-ARG BASE_VERSION=3.25.0
-ARG BASE_HASH=69447917796609cfd4bc55d0e4989e311549510ca3c5ee4eb768e25dce5f78bc
-FROM alpine:${BASE_VERSION}@sha256:${BASE_HASH} AS builder
+FROM alpine:3.25.0@sha256:69447917796609cfd4bc55d0e4989e311549510ca3c5ee4eb768e25dce5f78bc AS builder
 ARG OPENSSL_VERSION
 ARG APP_VERSION
 
