@@ -1,6 +1,6 @@
 # Build arguments for version pinning and reproducibility
-ARG BASE_VERSION=3.24.4
-ARG BASE_HASH=f59abe656b692d901e184be3445e084786602108599d2a51d229c0f5a48c71bf
+ARG BASE_VERSION=3.25.0
+ARG BASE_HASH=69447917796609cfd4bc55d0e4989e311549510ca3c5ee4eb768e25dce5f78bc
 FROM alpine:${BASE_VERSION}@sha256:${BASE_HASH} AS builder
 ARG OPENSSL_VERSION
 ARG APP_VERSION
@@ -41,7 +41,7 @@ RUN addgroup --system --gid "10001" nginx && adduser --disabled-password --shell
         python3-dev=3.14.10-r2 \
         cargo=1.100.1-r0 \
         rust=1.100.1-r0 \
-        pkgconf=3.0.11-r0
+        pkgconf=3.0.11-r0 \
     && git config --global advice.detachedHead false \
     && PCRE_VERSION=$(git ls-remote --tags --refs https://github.com/PCRE2Project/pcre2 'pcre2-*' | grep -v -- '-RC' | sed 's|.*/||' | tail -1) \
     && ZLIB_VERSION=$(git ls-remote --tags --refs https://github.com/zlib-ng/zlib-ng | sed 's|.*/||' | sed 's/^v//' | sort -V | tail -1) \
