@@ -146,7 +146,7 @@ nginx/
 - **C++ assertions** - enhanced standard library security checks
 - **Linker hardening** - read-only relocations and immediate binding, no-exec stack, separate code/data segments and CET enforcement
 - **Compiler warnings** - comprehensive warning set with errors for critical issues
-- **Compiler** - Clang/LLVM 22 toolchain with LLD linker
+- **Compiler** - Clang/LLVM toolchain with LLD linker
 
 ### **Runtime Security**
 - **Rootless by design** - unprivileged runtime user (Docker Bench Security, OCI Runtime Specification)
