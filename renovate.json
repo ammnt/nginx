@@ -18,8 +18,6 @@
       "groupName": "base image & apk packages",
       "automerge": true,
       "automergeType": "pr",
-      "separateMajorMinor": false,
-      "separateMultipleMajor": false,
       "prCreation": "not-pending"
     },
     {
