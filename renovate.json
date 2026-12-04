@@ -17,7 +17,10 @@
       "matchUpdateTypes": ["digest"],
       "groupName": "base image & apk packages",
       "automerge": true,
-      "automergeType": "pr"
+      "automergeType": "pr",
+      "separateMajorMinor": false,
+      "separateMultipleMajor": false,
+      "prCreation": "not-pending"
     },
     {
       "matchFileNames": ["Dockerfile.template"],
@@ -27,7 +30,10 @@
       ],
       "groupName": "base image & apk packages",
       "automerge": true,
-      "automergeType": "pr"
+      "automergeType": "pr",
+      "separateMajorMinor": false,
+      "separateMultipleMajor": false,
+      "prCreation": "not-pending"
     }
   ]
 }
