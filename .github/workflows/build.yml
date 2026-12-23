@@ -135,7 +135,7 @@ jobs:
           name: dive-report
           path: dive.report.json
 
-      - name: Attest image provenance📜
+      - name: Attest GHCR image provenance📜
         uses: actions/attest-build-provenance@4d101475d8b20a2381f78447822ac1eab6504dd8
         with:
           subject-name: ${{ env.REGISTRY }}/${{ env.IMAGE_NAME }}
@@ -144,6 +144,16 @@ jobs:
           show-summary: false
           github-token: ${{ secrets.GH_TOKEN }}
 
+      - name: Attest Docker Hub image provenance📜
+        continue-on-error: true
+        uses: actions/attest-build-provenance@4d101475d8b20a2381f78447822ac1eab6504dd8
+        with:
+          subject-name: index.docker.io/${{ env.IMAGE_NAME }}
+          subject-digest: ${{ steps.digest.outputs.digest }}
+          push-to-registry: true
+          show-summary: false
+          github-token: ${{ secrets.GH_TOKEN }}
+      
       - name: Install Cosign🔐
         uses: sigstore/cosign-installer@881c63bd87e38389154debd8331404ce7ca8a3ab
 
