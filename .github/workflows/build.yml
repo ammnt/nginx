@@ -153,7 +153,7 @@ jobs:
           push-to-registry: true
           show-summary: false
           github-token: ${{ secrets.GH_TOKEN }}
-      
+
       - name: Install Cosign🔐
         uses: sigstore/cosign-installer@881c63bd87e38389154debd8331404ce7ca8a3ab
 
@@ -323,5 +323,5 @@ jobs:
           port: ${{ secrets.SERVER_PORT }}
           script: |
             cd /home/${{ secrets.SERVER_USERNAME }}/agh
-            /usr/bin/docker compose pull web dns
-            /usr/bin/docker compose up -d web dns
+            /usr/bin/docker compose pull web
+            /usr/bin/docker compose up -d web
